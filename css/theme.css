@@ -1,0 +1,50 @@
+:root {
+  /* Soft Orchid / Pastel Lilac-Mauve Light-Purple Palette (Carmela Edition) */
+  --canvas: #E4C8F2;
+  --canvas-gradient: linear-gradient(155deg, #F4E6FA 0%, #E4C8F2 48%, #CFA6E6 100%);
+
+  --header-bg: linear-gradient(90deg, #FAF1FD 0%, #F1E1F9 100%);
+  --sheet-bg: linear-gradient(160deg, #FCF7FE 0%, #F4E7FA 100%);
+  --surface-tint: #F4E7FA;
+  --surface-card: #F8F0FC;
+  --surface-elevated: #EBD4F5;
+  --surface-paper: #FFFFFF;
+  --line: #D8B4EC;
+
+  --purple-light: #DFB9F2;
+  --purple-mid: #C285E3;
+  --accent-primary: #9B3DB8;
+  --accent-secondary: #B257CC;
+  --accent-deep: #6E2387;
+  --purple-gradient: linear-gradient(135deg, #DFB9F2 0%, #C285E3 52%, #9B3DB8 100%);
+  --purple-gradient-vertical: linear-gradient(180deg, #DFB9F2 0%, #9B3DB8 100%);
+  --royal-gradient: linear-gradient(135deg, #8A2EA8 0%, #431454 100%);
+  --banner-gradient: linear-gradient(125deg, #2B1038 0%, #611E7A 58%, #9B3DB8 100%);
+
+  --ink-primary: #2B1038;
+  --ink-navy: #3D1A50;
+  --ink-secondary: #4E2464;
+  --ink-muted: #6F4585;
+  --ink-on-dark: #FDF7FF;
+  --ink-on-dark-muted: #EED5FA;
+
+  --rule: rgba(61, 26, 80, 0.16);
+  --border-sheet: rgba(155, 61, 184, 0.24);
+
+  --shadow-sm: 0 6px 18px rgba(43, 16, 56, 0.08);
+  --shadow-md: 0 14px 34px rgba(43, 16, 56, 0.13);
+  --shadow-lg: 0 22px 54px rgba(43, 16, 56, 0.17);
+  --shadow-accent: 0 10px 26px rgba(138, 46, 168, 0.28);
+
+  --radius-media: 8px;
+  --radius-pill: 8px;
+
+  --font-display: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --container-max: 1140px;
+  --nav-height: 74px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
