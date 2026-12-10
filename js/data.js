@@ -11,7 +11,7 @@ export const PROFILE = {
   audioSrc: 'assets/audio/fly.mp3',
   motto: 'You will never taste the sweetest success if you never experienced the bitterness of sacrifice.',
   shortIntro:
-    '“You will never taste the sweetest success if you never experienced the bitterness of sacrifice.” — 3rd-year BTLED-HE student at the University of Camarines Norte, showcasing 11 PCK 2 activities.',
+    '“You will never taste the sweetest success if you never experienced the bitterness of sacrifice.” — 3rd-year BTLED-HE student at the University of Camarines Norte, showcasing 13 PCK 2 activities.',
   authorBio:
     'Carmela Joy Lamadrid is a student at the University of Camarines Norte, a 3rd year student taking up the Bachelor of Technical and Livelihood Education (Home Economics, BTLED-HE 3A). Her motto in life is: “You will never taste the sweetest success if you never experienced the bitterness of sacrifice.”',
 };
@@ -48,6 +48,22 @@ export const ACTIVITIES = [
   },
   {
     id: '02',
+    title: 'Teachable Machine',
+    subtitle: 'No-Code Image Classification Model (100% Confidence)',
+    date: '',
+    mediaLabel: '1 Photo',
+    description:
+      'In this activity, I explored Teachable Machine for the very first time and was truly amazed at how simple and user-friendly the platform is. As I tried training the model with different photos, sounds, and even my own gestures, I felt excited realizing that even someone like me with no deep technical background can actually create a working AI model in just a few minutes. It made me imagine my future students doing the same thing in my TLE class — identifying safety signs, sorting items, or recognizing equipment all while having fun. However, I also realized that knowing how to use the tool is different from knowing how to teach with it effectively. What I need to improve is designing complete lesson activities around it, preparing clear step-by-step guides, and creating backup plans for learners who might not have reliable internet access at home so no one gets left behind.',
+    media: {
+      type: 'gallery',
+      contain: true,
+      items: [
+        { src: 'assets/img/act-02-teachable-machine.jpg', alt: 'Teachable Machine webcam preview classifying Vegetable Crackers at 100% confidence' },
+      ],
+    },
+  },
+  {
+    id: '03',
     title: 'Lesson Plan',
     subtitle: '4As Format · Grade 9 TLE Cookery: Mise en Place & Fresh Cold Appetizers',
     date: '',
@@ -158,7 +174,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '03',
+    id: '04',
     title: 'Generate Image',
     subtitle: 'AI Visual Transformation — Reference Photo & Descriptive Prompt',
     date: '',
@@ -176,7 +192,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '04',
+    id: '05',
     title: 'PowerPoint Presentation (Gamma.com)',
     subtitle: 'Mise en Place & Fresh Cold Appetizers — 10-Slide Visual Deck',
     date: '',
@@ -195,7 +211,21 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '05',
+    id: '06',
+    title: 'Application (Google AI Studio)',
+    subtitle: 'Garde Manger — Interactive Culinary Web Application',
+    date: '',
+    mediaLabel: 'Web App',
+    description:
+      'Exploring Google AI Studio opened my eyes to the many different ways that artificial intelligence can support me as a future educator. I tried using the tool to draft my lesson guides, create example scenarios for group activities, and make sets of guide questions for our class discussions. It amazed me how much time I can save during my lesson preparation. However, this activity also gave me a very important realization: AI is only an assistant and never a complete replacement for my own critical thinking. Every output that AI creates still needs my careful review so I can make sure that the content fits my curriculum and the unique needs of my learners. I will build a routine of fact-checking, editing, and improving all AI-generated materials before I share them with anyone. I will also practice writing better prompts so the AI can give me more relevant and useful drafts. Most importantly, I will keep studying our official curriculum guides so I can confidently evaluate whether the AI’s suggestions are aligned with the learning goals that I need to achieve for my TLE classes.',
+    media: {
+      type: 'web-app',
+      tag: 'Google AI Studio · Garde Manger',
+      appUrl: 'https://garde-manger-1.ai.studio/',
+    },
+  },
+  {
+    id: '07',
     title: 'Oral Recitation',
     subtitle: 'Classroom Q&A and Spontaneous Articulation',
     date: '',
@@ -210,7 +240,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '06',
+    id: '08',
     title: 'Enroll to Arden University (Certificate)',
     subtitle: 'FutureLearn & Arden University — Mindset for Success',
     date: '',
@@ -226,7 +256,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '07',
+    id: '09',
     title: 'Unit 6: Innovative Technologies for Teaching, Learning, and Assessment',
     subtitle: 'Interactive Digital Teaching & Assessment Module (5 of 5 Done)',
     date: '',
@@ -242,7 +272,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '08',
+    id: '10',
     title: 'World Café Activity',
     subtitle: 'Collaborative Table Discussions & Shared Teaching Insights',
     date: '',
@@ -257,7 +287,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '09',
+    id: '11',
     title: 'Unit 7: Social, Ethical, and Legal Responsibilities in Technology Use',
     subtitle: 'Digital Citizenship, Privacy & Responsible Tech Module (6 of 6 Done)',
     date: '',
@@ -273,7 +303,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '10',
+    id: '12',
     title: 'Week-Talk: Deal or No Deal',
     subtitle: 'Interactive Classroom Game Review Session',
     date: '',
@@ -288,7 +318,7 @@ export const ACTIVITIES = [
     },
   },
   {
-    id: '11',
+    id: '13',
     title: 'Advocacy — “Every Drop Counts”',
     subtitle: 'Water Conservation Video Campaign · “Save Water Today for a Better Tomorrow!”',
     date: '',

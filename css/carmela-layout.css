@@ -369,6 +369,30 @@
   transform: scale(1.04);
 }
 
+.work-thumb--plate {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px 20px;
+  background: var(--royal-gradient);
+  color: var(--ink-on-dark);
+}
+
+.work-thumb-no {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  font-style: italic;
+  line-height: 0.9;
+}
+
+.work-thumb-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
 .work-body {
   position: relative;
   z-index: 1;

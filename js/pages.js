@@ -49,12 +49,20 @@ function buildActivityCard(activity) {
   card.href = `#activity/${activity.id}`;
 
   const thumb = el('div', 'work-thumb');
-  const tImg = document.createElement('img');
-  tImg.src = getThumbSrc(activity);
-  tImg.alt = `${activity.title} preview`;
-  tImg.loading = 'lazy';
-  tImg.decoding = 'async';
-  thumb.appendChild(tImg);
+  if (activity.media && activity.media.type === 'web-app') {
+    thumb.classList.add('work-thumb--plate');
+    thumb.append(
+      el('span', 'work-thumb-no', activity.id),
+      el('span', 'work-thumb-tag', 'Google AI Studio')
+    );
+  } else {
+    const tImg = document.createElement('img');
+    tImg.src = getThumbSrc(activity);
+    tImg.alt = `${activity.title} preview`;
+    tImg.loading = 'lazy';
+    tImg.decoding = 'async';
+    thumb.appendChild(tImg);
+  }
   card.appendChild(thumb);
 
   const body = el('div', 'work-body');

@@ -306,6 +306,32 @@ export function renderActivityMedia(activity) {
     return stack;
   }
 
+  if (media.type === 'web-app') {
+    const appCard = document.createElement('div');
+    appCard.className = 'drive-card';
+
+    const iframe = document.createElement('iframe');
+    iframe.className = 'drive-iframe';
+    iframe.src = media.appUrl;
+    iframe.title = `${activity.title} web application`;
+    iframe.loading = 'lazy';
+
+    const bar = document.createElement('div');
+    bar.className = 'drive-bar';
+    const tag = document.createElement('span');
+    tag.className = 'pill-tag';
+    tag.textContent = media.tag || 'Web Application';
+
+    const buttons = document.createElement('div');
+    buttons.className = 'viewer-actions-buttons';
+    buttons.appendChild(createActionLink(media.appUrl, 'Open Application', 'btn--accent'));
+
+    bar.append(tag, buttons);
+    appCard.append(iframe, bar);
+    stack.appendChild(appCard);
+    return stack;
+  }
+
   if (media.type === 'google-slides') {
     const slidesCard = document.createElement('div');
     slidesCard.className = 'drive-card';
